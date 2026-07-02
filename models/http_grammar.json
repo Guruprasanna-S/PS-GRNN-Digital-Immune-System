@@ -1,0 +1,15 @@
+{
+    "start_state": "S0_Start",
+    "states": [
+        "S0_Start",
+        "S1_HTTP_PACKET"
+    ],
+    "transitions": {
+        "S0_Start": {
+            "HTTP_PACKET": "S1_HTTP_PACKET"
+        },
+        "S1_HTTP_PACKET": {
+            "HTTP_PACKET": "S1_HTTP_PACKET"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+torch
+scapy
+pyshark
+streamlit
+geocoder
+ipaddress
+pydeck
+graphviz
+flask
+requests
+waitress

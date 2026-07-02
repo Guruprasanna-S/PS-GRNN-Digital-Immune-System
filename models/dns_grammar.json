@@ -1,0 +1,22 @@
+{
+    "start_state": "S0_Start",
+    "states": [
+        "S0_Start",
+        "S1_DNS_QUERY",
+        "S2_DNS_RESPONSE"
+    ],
+    "transitions": {
+        "S0_Start": {
+            "DNS_QUERY": "S1_DNS_QUERY",
+            "DNS_RESPONSE": "S2_DNS_RESPONSE"
+        },
+        "S1_DNS_QUERY": {
+            "DNS_QUERY": "S1_DNS_QUERY",
+            "DNS_RESPONSE": "S2_DNS_RESPONSE"
+        },
+        "S2_DNS_RESPONSE": {
+            "DNS_QUERY": "S1_DNS_QUERY",
+            "DNS_RESPONSE": "S2_DNS_RESPONSE"
+        }
+    }
+}
